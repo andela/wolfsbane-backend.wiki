@@ -30,9 +30,9 @@ The message header is a single line that contains a succinct description of the 
 
 #####`<subject>` This is a very short description of the change.
 
-use imperative, present tense: “change” not “changed” nor “changes”
-don't capitalize the first letter
-no dot (.) at the end
+**`use imperative, present tense: “change” not “changed” nor “changes”`**
+**`don't capitalize the first letter`**
+**`no dot (.) at the end`**
 
 ## Message Body
 
